@@ -1,4 +1,4 @@
-# data-types
+# data types
 a=10
 b=15.5
 name="gayatri"
